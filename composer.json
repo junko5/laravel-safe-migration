@@ -1,0 +1,32 @@
+{
+    "name": "junko5/laravel-safe-migration",
+    "description": "MCP server for safe Laravel database migrations with confirmation prompts",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "mcp",
+        "migration",
+        "database",
+        "safety"
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0|^12.0",
+        "laravel/mcp": "^0.2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "junko5\\SafeMigration\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "junko5\\SafeMigration\\SafeMigrationServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
